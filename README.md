@@ -4,8 +4,8 @@ An in-game editor for train types, with one-click cost sets and a preset library
 
 *Editor by Lezpllz, with Claude*
 
-## Updating from 1.0
-Replace the old `train-workshop` folder with this one. The mod keeps the same id and storage keys, so your types and presets should carry over.
+## Updating from 1.1.1 or earlier
+Version 1.1.2 changes the mod id from `com.trainworkshop.editor` to `train-workshop`, which Railyard requires. The game stores mod data by id, so saved types and presets do not carry over by themselves. Before updating, use **Export** (Edit tab) and **Export library** (Library tab), then import both in the new version. Remove the old `train-workshop` folder so the two versions don't run together.
 
 ## Install
 1. Put this whole `train-workshop` folder inside your Subway Builder mods folder:
