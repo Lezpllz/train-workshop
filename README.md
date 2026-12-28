@@ -4,6 +4,8 @@ An in-game editor for train types, with one-click cost sets and a preset library
 
 *Editor by Lezpllz, with Claude*
 
+*Contributors: see [`AGENTS.md`](AGENTS.md) for the engineering handbook (maintainers, contributors, and AI coding agents).*
+
 ## Updating from 1.1.1 or earlier
 Version 1.1.2 changes the mod id from `com.trainworkshop.editor` to `train-workshop`, which Railyard requires. The game stores mod data by id, so saved types and presets do not carry over by themselves. Before updating, use **Export** (Edit tab) and **Export library** (Library tab), then import both in the new version. Remove the old `train-workshop` folder so the two versions don't run together.
 
